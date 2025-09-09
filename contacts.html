@@ -8,20 +8,43 @@
 </head>
 <body>
   <header>
-    <h1>Integracija DOO</h1>
+    <div class="brand">
+      <img src="logo integracija.jpg" alt="Integracija DOO" class="logo">
+      <h1>Integracija DOO</h1>
+    </div>
     <nav>
       <a href="index.html">Početna</a>
       <a href="about.html">O nama</a>
       <a href="products.html">Proizvodi</a>
       <a href="cooperation.html">Saradnja</a>
       <a href="contacts.html" class="active">Kontakt</a>
+      <a href="tel:+381629403907" class="btn btn-sm">+381 62 940 3907</a>
     </nav>
   </header>
   <main>
     <h2>Kontakt</h2>
-    <p>Email: <a href="mailto:doosrbija@gmail.com">doosrbija@gmail.com</a></p>
-    <p>Telefon: +381 XX XXX XXXX</p>
-    <p>Adresa: Beograd, Srbija</p>
+    <div class="card">
+      <p>Email: <a href="mailto:doosrbija@gmail.com">doosrbija@gmail.com</a></p>
+      <p>Telefon: <a href="tel:+381629403907">+381 62 940 3907</a></p>
+      <p>Adresa: Beograd, Srbija</p>
+    </div>
+
+    <section class="contactform">
+      <h3>Pošaljite upit</h3>
+      <form method="post" action="#" onsubmit="window.location='mailto:doosrbija@gmail.com?subject=Upit%20sa%20sajta&body=Ime:%20'+encodeURIComponent(this.name.value)+'%0AEmail:%20'+encodeURIComponent(this.email.value)+'%0APoruka:%0A'+encodeURIComponent(this.message.value); return false;">
+        <label>Ime i prezime
+          <input type="text" name="name" required>
+        </label>
+        <label>Email
+          <input type="email" name="email" required>
+        </label>
+        <label>Poruka
+          <textarea name="message" rows="5" required></textarea>
+        </label>
+        <button class="btn" type="submit">Pošalji</button>
+      </form>
+      <p class="muted">Kasnije možemo povezati pravi formular (Formspree) bez servera.</p>
+    </section>
   </main>
   <footer>
     <p>&copy; 2025 Integracija DOO</p>

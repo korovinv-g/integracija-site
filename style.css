@@ -1,59 +1,66 @@
-/* Modern, clean design for Integracija DOO */
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+/* Variant B — Natural & clean */
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&display=swap');
 
 :root{
-  --bg:#F8FAFC;         /* page background */
-  --text:#1F2937;       /* dark text */
-  --muted:#6B7280;      /* secondary text */
-  --card:#FFFFFF;       /* cards */
-  --border:#E5E7EB;     /* borders */
-  --primary:#0B6E4F;    /* accent (green) */
-  --primary-700:#0A5D43;
+  --bg:#FAF7F2;
+  --text:#1F2937;
+  --muted:#5B616E;
+  --card:#FFFFFF;
+  --border:#E5E7EB;
+  --primary:#0B6E4F;
+  --accent:#1E5A7A;
 }
 
 *{box-sizing:border-box}
 html,body{height:100%}
-body{
-  font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
-  margin:0;
-  color:var(--text);
-  background:var(--bg);
-  line-height:1.6;
-}
+body{font-family:'Manrope',system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;margin:0;color:var(--text);background:var(--bg);line-height:1.6}
 
 /* Header */
-header{
-  position: sticky;
-  top: 0;
-  z-index: 50;
-  background:#fff;
-  border-bottom:1px solid var(--border);
-  padding:14px 22px;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-}
-header h1{margin:0;font-size:20px;letter-spacing:.3px}
-nav a{
-  margin-left:16px;
-  text-decoration:none;
-  color:var(--text);
-  padding:8px 10px;
-  border-radius:10px;
-  border:1px solid transparent;
-  transition: all .18s ease-in-out;
-}
+header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--border);padding:12px 20px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{height:34px;width:auto;border-radius:6px}
+header h1{margin:0;font-size:18px;letter-spacing:.2px}
+nav a{margin-left:12px;text-decoration:none;color:var(--text);padding:8px 10px;border-radius:10px;border:1px solid transparent;transition:.18s}
 nav a:hover{border-color:var(--border);background:#fff}
-nav a.active{border-color:var(--primary); color:var(--primary)}
+nav a.active{border-color:var(--primary);color:var(--primary)}
+
+.btn{display:inline-block;background:var(--primary);color:#fff;padding:10px 14px;border-radius:12px;text-decoration:none;font-weight:700;box-shadow:0 6px 14px rgba(11,110,79,.18);transition:.15s}
+.btn:hover{transform:translateY(-1px);background:#095941}
+.btn-sm{padding:8px 10px;border-radius:10px}
+.btn-outline{background:transparent;color:var(--primary);border:1px solid var(--primary);box-shadow:none}
+.btn-outline:hover{background:var(--primary);color:#fff}
 
 /* Layout */
-main{max-width:1100px; margin:0 auto; padding:28px 22px}
-section{
-  background:linear-gradient(180deg,#ffffff 0%, #F3F7FA 100%);
-  border:1px solid var(--border);
-  padding:36px 26px;
-  border-radius:16px;
-  box-shadow:0 6px 16px rgba(2,8,23,.06)
-}
+main{max-width:1100px;margin:0 auto;padding:26px 18px}
+section{background:linear-gradient(180deg,#ffffff 0%, #F6F6F3 100%);border:1px solid var(--border);padding:28px 22px;border-radius:16px;box-shadow:0 6px 16px rgba(2,8,23,.05)}
 
-h2{font-size:28px; margin
+h2{font-size:28px;margin:0 0 14px 0}
+.muted{color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:16px}
+
+/* Hero */
+.hero{background-image:linear-gradient(rgba(255,255,255,.7), rgba(255,255,255,.7)), var(--hero);background-size:cover;background-position:center;border:1px solid var(--border)}
+.hero__inner{max-width:760px}
+.hero__inner h2{font-size:32px;margin:0 0 8px 0}
+.hero__cta{display:flex;gap:12px;margin-top:12px}
+
+/* Grid & product cards */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.product{background:var(--card);border:1px solid var(--border);border-radius:16px;overflow:hidden;box-shadow:0 4px 12px rgba(2,8,23,.05)}
+.product__img{width:100%;height:220px;object-fit:cover;background:#fff}
+.product__body{padding:14px}
+.product h3{margin:0 0 6px 0;color:var(--primary)}
+
+/* Contact form */
+.contactform{margin-top:18px}
+.contactform form{display:grid;gap:10px;max-width:520px}
+.contactform input,.contactform textarea{width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:10px;font:inherit;background:#fff}
+.contactform label{display:grid;gap:6px;color:var(--muted)}
+
+/* Footer */
+footer{margin-top:28px;background:#0F172A;color:#E2E8F0;text-align:center;padding:18px}
+footer p{margin:0}
+
+/* Responsive */
+@media (max-width:920px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.grid{grid-template-columns:1fr}.hero__inner h2{font-size:26px}}
