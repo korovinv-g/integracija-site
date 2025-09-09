@@ -1,51 +1,59 @@
-body {
-  font-family: Arial, sans-serif;
-  margin: 0;
-  padding: 0;
-  background: #f9f9f9;
-  color: #333;
+/* Modern, clean design for Integracija DOO */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+:root{
+  --bg:#F8FAFC;         /* page background */
+  --text:#1F2937;       /* dark text */
+  --muted:#6B7280;      /* secondary text */
+  --card:#FFFFFF;       /* cards */
+  --border:#E5E7EB;     /* borders */
+  --primary:#0B6E4F;    /* accent (green) */
+  --primary-700:#0A5D43;
 }
-header {
-  background: #004080;
-  color: white;
-  padding: 10px 20px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  margin:0;
+  color:var(--text);
+  background:var(--bg);
+  line-height:1.6;
 }
-header h1 {
-  margin: 0;
+
+/* Header */
+header{
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background:#fff;
+  border-bottom:1px solid var(--border);
+  padding:14px 22px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
 }
-nav a {
-  color: white;
-  margin-left: 15px;
-  text-decoration: none;
+header h1{margin:0;font-size:20px;letter-spacing:.3px}
+nav a{
+  margin-left:16px;
+  text-decoration:none;
+  color:var(--text);
+  padding:8px 10px;
+  border-radius:10px;
+  border:1px solid transparent;
+  transition: all .18s ease-in-out;
 }
-nav a.active, nav a:hover {
-  text-decoration: underline;
+nav a:hover{border-color:var(--border);background:#fff}
+nav a.active{border-color:var(--primary); color:var(--primary)}
+
+/* Layout */
+main{max-width:1100px; margin:0 auto; padding:28px 22px}
+section{
+  background:linear-gradient(180deg,#ffffff 0%, #F3F7FA 100%);
+  border:1px solid var(--border);
+  padding:36px 26px;
+  border-radius:16px;
+  box-shadow:0 6px 16px rgba(2,8,23,.06)
 }
-main {
-  padding: 20px;
-}
-.product {
-  background: white;
-  margin: 15px 0;
-  padding: 15px;
-  border-radius: 8px;
-  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-}
-.btn {
-  display: inline-block;
-  background: #004080;
-  color: white;
-  padding: 10px 15px;
-  border-radius: 5px;
-  text-decoration: none;
-}
-footer {
-  background: #004080;
-  color: white;
-  text-align: center;
-  padding: 10px;
-  margin-top: 20px;
-}
+
+h2{font-size:28px; margin
